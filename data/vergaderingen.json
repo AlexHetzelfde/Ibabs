@@ -15,6 +15,78 @@
     "bijgewerkt": "10-12-2026"
   },
   {
+    "id": "76120168-27be-4e71-a3ff-d08f7ca8ceda",
+    "titel": "Raadsvergadering",
+    "type": "Raadsvergadering",
+    "datum": "2026-12-17",
+    "start": "2026-12-17T18:00:00",
+    "eind": "2026-12-17T22:00:00",
+    "locatie": "Raadzaal",
+    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Agenda/Index/76120168-27be-4e71-a3ff-d08f7ca8ceda",
+    "video_id": null,
+    "video_link": null,
+    "heeft_video": true,
+    "agendapunten": [
+      {
+        "nummer": "1",
+        "titel": "Opening en mededelingen"
+      },
+      {
+        "nummer": "2",
+        "titel": "Vaststellen van de agenda"
+      },
+      {
+        "nummer": "2.1",
+        "titel": "Voorstel spreektijd"
+      },
+      {
+        "nummer": "3",
+        "titel": "Stemmingen"
+      },
+      {
+        "nummer": "3.1",
+        "titel": "Algemeen Delegatiebesluit Zaanstad 2026"
+      },
+      {
+        "nummer": "3.2",
+        "titel": "Re-integratieverordening Participatiewet Zaanstad 2027"
+      },
+      {
+        "nummer": "3.3",
+        "titel": "Verordening maatregelen Participatiewet, IOAW en IOAZ"
+      },
+      {
+        "nummer": "3.4",
+        "titel": "Verordening tot wijziging van de Re-integratieverordening Participatiewet Zaanstad 2025"
+      },
+      {
+        "nummer": "4",
+        "titel": "Debat"
+      },
+      {
+        "nummer": "4.1",
+        "titel": "Integraal Veiligheidsplan 2027 - 2030"
+      },
+      {
+        "nummer": "4.2",
+        "titel": "Grondstoffenplan 2027-2032"
+      },
+      {
+        "nummer": "4.3",
+        "titel": "Najaarsrapportage 2026"
+      },
+      {
+        "nummer": "5",
+        "titel": "Motie Vreemd aan de orde"
+      },
+      {
+        "nummer": "5.1",
+        "titel": "26M104 Motie Vreemd Onderzoek naar de inzet en financiering van SUS-teams in het Zaanse uitgaansgebied"
+      }
+    ],
+    "bijgewerkt": "11-12-2026"
+  },
+  {
     "id": "2c84f676-8892-405e-a499-f6de20845cee",
     "titel": "Raadsvergadering",
     "type": "Raadsvergadering",
