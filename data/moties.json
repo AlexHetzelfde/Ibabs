@@ -10,7 +10,7 @@
     "indiener": "Cornelisse, Natasja",
     "medeondertekenaars": [],
     "datum": "2026-12-17",
-    "agendapunt": "Raadsvergadering 17-12-2026 5.1. 26M104 Motie Vreemd Onderzoek naar de inzet en financiering van SUS-teams in het Zaanse uitgaansgebied",
+    "agendapunt": "Raadsvergadering 17-12-2026 7.3. 26M104 Motie Vreemd Onderzoek naar de inzet en financiering van SUS-teams in het Zaanse uitgaansgebied",
     "status": "",
     "voor_pct": null,
     "tegen_pct": null,
@@ -30,7 +30,7 @@
       "Vos, Robbert"
     ],
     "datum": "2026-12-17",
-    "agendapunt": "Raadsvergadering 17-12-2026 4.2. Grondstoffenplan 2027-2032",
+    "agendapunt": "Raadsvergadering 17-12-2026 6.2. Grondstoffenplan 2027-2032",
     "status": "",
     "voor_pct": null,
     "tegen_pct": null,
@@ -48,7 +48,7 @@
     "indiener": "Hendriks, Nick",
     "medeondertekenaars": [],
     "datum": "2026-12-17",
-    "agendapunt": "Raadsvergadering 17-12-2026 4.1. Integraal Veiligheidsplan 2027 - 2030",
+    "agendapunt": "Raadsvergadering 17-12-2026 6.1. Integraal Veiligheidsplan 2027 - 2030",
     "status": "",
     "voor_pct": null,
     "tegen_pct": null,
@@ -68,7 +68,63 @@
       "Velden, Perry van der \nLopes, Fidel\nCornelisse, Natasja \nDegenhart, Rens\nKoca, Yusuf\nHaan, Jochem de"
     ],
     "datum": "2026-12-17",
-    "agendapunt": "Raadsvergadering 17-12-2026 5.2. 26M105 Motie Vreemd Opheffen camperplaats Wandelweg Wormerveer",
+    "agendapunt": "Raadsvergadering 17-12-2026 7.2. 26M105 Motie Vreemd Opheffen camperplaats Wandelweg Wormerveer",
+    "status": "",
+    "voor_pct": null,
+    "tegen_pct": null,
+    "fracties_voor": null,
+    "fracties_tegen": null
+  },
+  {
+    "id": "57e4fe74-feb9-479f-a658-f9b15ef419e9",
+    "titel": "26M109 Motie actueel onderzoek naar gemeentebrede nascheiding",
+    "type": "Motie",
+    "partij": "PVV",
+    "fracties": [
+      "PVV"
+    ],
+    "indiener": "Cornelisse, Natasja",
+    "medeondertekenaars": [],
+    "datum": "2026-12-17",
+    "agendapunt": "Raadsvergadering 17-12-2026 6.2. Grondstoffenplan 2027-2032",
+    "status": "",
+    "voor_pct": null,
+    "tegen_pct": null,
+    "fracties_voor": null,
+    "fracties_tegen": null
+  },
+  {
+    "id": "4c2dd5ab-ff48-4375-ba68-37b7e79806b1",
+    "titel": "26M108 Motie Een mobiele milieustraat in Zaanse wijken en dorpen",
+    "type": "Motie",
+    "partij": "CDA",
+    "fracties": [
+      "CDA"
+    ],
+    "indiener": "Hendriks, Nick",
+    "medeondertekenaars": [],
+    "datum": "2026-12-17",
+    "agendapunt": "Raadsvergadering 17-12-2026 6.2. Grondstoffenplan 2027-2032",
+    "status": "",
+    "voor_pct": null,
+    "tegen_pct": null,
+    "fracties_voor": null,
+    "fracties_tegen": null
+  },
+  {
+    "id": "3b5bb79d-82c6-4377-a9a2-5c3482a7e5ff",
+    "titel": "26M107 Motie vreemd Onderzoek de samenwerking tussen de gemeente en Pact Zaandam-Oost",
+    "type": "Motie",
+    "partij": "DZ\nROSA",
+    "fracties": [
+      "DZ\nROSA"
+    ],
+    "indiener": "Rot, Juliette",
+    "medeondertekenaars": [
+      "Kuyper, Hans"
+    ],
+    "datum": "2026-12-17",
+    "agendapunt": "Raadsvergadering 17-12-2026 7.1. 26M107 Motie vreemd Onderzoek de samenwerking tussen de gemeente en Pact Zaandam-Oost",
     "status": "",
     "voor_pct": null,
     "tegen_pct": null,
