@@ -18,6 +18,64 @@
     "fracties_tegen": null
   },
   {
+    "id": "39597771-cd95-4a86-b0e4-d4ecfb33a672",
+    "titel": "26M106 Motie Bereid Zaanstad voor op gescheiden inzameling van luiers, menstruatie- en incontinentiemateriaal",
+    "type": "Motie",
+    "partij": "CDA\nD66",
+    "fracties": [
+      "CDA\nD66"
+    ],
+    "indiener": "Hendriks, Nick",
+    "medeondertekenaars": [
+      "Vos, Robbert"
+    ],
+    "datum": "2026-12-17",
+    "agendapunt": "Raadsvergadering 17-12-2026 4.2. Grondstoffenplan 2027-2032",
+    "status": "",
+    "voor_pct": null,
+    "tegen_pct": null,
+    "fracties_voor": null,
+    "fracties_tegen": null
+  },
+  {
+    "id": "4b0bb98b-3874-44f2-ad69-c0b0a6f143e3",
+    "titel": "26A59 Amendement Ouderen beschermen tegen oplichting",
+    "type": "Amendement",
+    "partij": "CDA",
+    "fracties": [
+      "CDA"
+    ],
+    "indiener": "Hendriks, Nick",
+    "medeondertekenaars": [],
+    "datum": "2026-12-17",
+    "agendapunt": "Raadsvergadering 17-12-2026 4.1. Integraal Veiligheidsplan 2027 - 2030",
+    "status": "",
+    "voor_pct": null,
+    "tegen_pct": null,
+    "fracties_voor": null,
+    "fracties_tegen": null
+  },
+  {
+    "id": "98f4083d-2a25-43e6-a5ad-dd2916a5654a",
+    "titel": "26M105 Motie Vreemd Opheffen camperplaats Wandelweg Wormerveer",
+    "type": "Motie",
+    "partij": "CDA\nD66\nDENK\nLokaal Zaans\nPOV\nPVV\nVVD",
+    "fracties": [
+      "CDA\nD66\nDENK\nLokaal Zaans\nPOV\nPVV\nVVD"
+    ],
+    "indiener": "Hendriks, Nick",
+    "medeondertekenaars": [
+      "Velden, Perry van der \nLopes, Fidel\nCornelisse, Natasja \nDegenhart, Rens\nKoca, Yusuf\nHaan, Jochem de"
+    ],
+    "datum": "2026-12-17",
+    "agendapunt": "Raadsvergadering 17-12-2026 5.2. 26M105 Motie Vreemd Opheffen camperplaats Wandelweg Wormerveer",
+    "status": "",
+    "voor_pct": null,
+    "tegen_pct": null,
+    "fracties_voor": null,
+    "fracties_tegen": null
+  },
+  {
     "id": "1bd5705a-7108-43a4-8b3e-e0ad6a6c8848",
     "titel": "26A48 Amendement Participatieverordening – wijziging artikel 3, vierde lid, onderdeel a",
     "type": "Amendement",
