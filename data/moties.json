@@ -50,10 +50,10 @@
     "datum": "2026-12-17",
     "agendapunt": "Raadsvergadering 17-12-2026 6.1. Integraal Veiligheidsplan 2027 - 2030",
     "status": "",
-    "voor_pct": null,
-    "tegen_pct": null,
-    "fracties_voor": null,
-    "fracties_tegen": null
+    "voor_pct": 16,
+    "tegen_pct": 84,
+    "fracties_voor": "CDA  (1), DENK (2), Forum voor Democratie (3)",
+    "fracties_tegen": "D66 (2), Democratisch Zaanstad (2), Lokaal Zaans (8), Partij voor de Dieren (1), POV (4), PRO (6), PVV (3), ROSA (2), SP (1), VVD (3)"
   },
   {
     "id": "98f4083d-2a25-43e6-a5ad-dd2916a5654a",
@@ -70,10 +70,10 @@
     "datum": "2026-12-17",
     "agendapunt": "Raadsvergadering 17-12-2026 7.1. 26M105 Motie Vreemd Opheffen camperplaats Wandelweg Wormerveer",
     "status": "",
-    "voor_pct": null,
-    "tegen_pct": null,
-    "fracties_voor": null,
-    "fracties_tegen": null
+    "voor_pct": 68,
+    "tegen_pct": 32,
+    "fracties_voor": "CDA  (1), D66 (2), DENK (2), Forum voor Democratie (3), Lokaal Zaans (8), POV (4), PVV (3), VVD (3)",
+    "fracties_tegen": "Democratisch Zaanstad (2), Partij voor de Dieren (1), PRO (6), ROSA (2), SP (1)"
   },
   {
     "id": "57e4fe74-feb9-479f-a658-f9b15ef419e9",
@@ -88,10 +88,10 @@
     "datum": "2026-12-17",
     "agendapunt": "Raadsvergadering 17-12-2026 6.2. Grondstoffenplan 2027-2032",
     "status": "",
-    "voor_pct": null,
-    "tegen_pct": null,
-    "fracties_voor": null,
-    "fracties_tegen": null
+    "voor_pct": 32,
+    "tegen_pct": 68,
+    "fracties_voor": "Democratisch Zaanstad (2), Forum voor Democratie (3), POV (4), PVV (3)",
+    "fracties_tegen": "CDA  (1), D66 (2), DENK (2), Lokaal Zaans (8), Partij voor de Dieren (1), PRO (6), ROSA (2), SP (1), VVD (3)"
   },
   {
     "id": "4c2dd5ab-ff48-4375-ba68-37b7e79806b1",
@@ -166,10 +166,10 @@
     "datum": "2026-12-17",
     "agendapunt": "Raadsvergadering 17-12-2026 6.2. Grondstoffenplan 2027-2032",
     "status": "",
-    "voor_pct": null,
-    "tegen_pct": null,
-    "fracties_voor": null,
-    "fracties_tegen": null
+    "voor_pct": 32,
+    "tegen_pct": 68,
+    "fracties_voor": "Democratisch Zaanstad (2), Forum voor Democratie (3), POV (4), PVV (3)",
+    "fracties_tegen": "CDA  (1), D66 (2), DENK (2), Lokaal Zaans (8), Partij voor de Dieren (1), PRO (6), ROSA (2), SP (1), VVD (3)"
   },
   {
     "id": "fd0c8426-3a8b-4f67-a479-932fcbb3dee4",
@@ -184,7 +184,7 @@
       "Ejder, Zozan\nHendriks, Nick"
     ],
     "datum": "2026-12-17",
-    "agendapunt": "Raadsvergadering 17-12-2026 7.5. 26M113 Motie Vreemd Geef de auto de ruimte, maar stel grenzen",
+    "agendapunt": "Raadsvergadering 17-12-2026 7.6. 26M113 Motie Vreemd Geef de auto de ruimte, maar stel grenzen",
     "status": "",
     "voor_pct": null,
     "tegen_pct": null,
@@ -226,10 +226,10 @@
     "datum": "2026-12-17",
     "agendapunt": "Raadsvergadering 17-12-2026 7.3. 26M111 Motie Vreemd Zaanse boeren voorop in Polder Westzaan",
     "status": "",
-    "voor_pct": null,
-    "tegen_pct": null,
-    "fracties_voor": null,
-    "fracties_tegen": null
+    "voor_pct": 68,
+    "tegen_pct": 32,
+    "fracties_voor": "CDA  (1), Democratisch Zaanstad (2), DENK (2), Forum voor Democratie (3), Lokaal Zaans (8), POV (4), PVV (3), VVD (3)",
+    "fracties_tegen": "D66 (2), Partij voor de Dieren (1), PRO (6), ROSA (2), SP (1)"
   },
   {
     "id": "af4403ea-80fc-441a-9e4b-6309cbae3d8a",
@@ -246,10 +246,10 @@
     "datum": "2026-12-17",
     "agendapunt": "Raadsvergadering 17-12-2026 6.3. Najaarsrapportage 2026",
     "status": "",
-    "voor_pct": null,
-    "tegen_pct": null,
-    "fracties_voor": null,
-    "fracties_tegen": null
+    "voor_pct": 29,
+    "tegen_pct": 71,
+    "fracties_voor": "Partij voor de Dieren (1), POV (1), PRO (6), ROSA (2), SP (1)",
+    "fracties_tegen": "CDA  (1), D66 (2), Democratisch Zaanstad (2), DENK (2), Forum voor Democratie (3), Lokaal Zaans (8), POV (3), PVV (3), VVD (3)"
   },
   {
     "id": "699f9d87-f846-448d-a1ed-130232b32cfb",
@@ -266,10 +266,10 @@
     "datum": "2026-12-17",
     "agendapunt": "Raadsvergadering 17-12-2026 6.2. Grondstoffenplan 2027-2032",
     "status": "",
-    "voor_pct": null,
-    "tegen_pct": null,
-    "fracties_voor": null,
-    "fracties_tegen": null
+    "voor_pct": 32,
+    "tegen_pct": 68,
+    "fracties_voor": "Democratisch Zaanstad (2), Forum voor Democratie (3), POV (4), PVV (3)",
+    "fracties_tegen": "CDA  (1), D66 (2), DENK (2), Lokaal Zaans (8), Partij voor de Dieren (1), PRO (6), ROSA (2), SP (1), VVD (3)"
   },
   {
     "id": "ec0259f3-3f2f-486b-8e43-cfa66d468c9d",
@@ -310,6 +310,162 @@
     "tegen_pct": null,
     "fracties_voor": null,
     "fracties_tegen": null
+  },
+  {
+    "id": "976cd046-9a9c-4ce7-82ac-c6772848b881",
+    "titel": "26M117 Motie vreemd Een einde aan circussen met dieren in Zaanstad",
+    "type": "Motie",
+    "partij": "PvdD\nSP\nPRO\nROSA\nD66\nDENK",
+    "fracties": [
+      "PvdD\nSP\nPRO\nROSA\nD66\nDENK"
+    ],
+    "indiener": "Pieterson, Marijn",
+    "medeondertekenaars": [
+      "Groot, Anna de\nZeltsburg, Lilit\nSchuttevaer, Mariska \nVos, Robbert\nKoca, Yusuf"
+    ],
+    "datum": "2026-12-17",
+    "agendapunt": "Raadsvergadering 17-12-2026 7.5. 26M117 Motie vreemd Een einde aan circussen met dieren in Zaanstad",
+    "status": "",
+    "voor_pct": null,
+    "tegen_pct": null,
+    "fracties_voor": null,
+    "fracties_tegen": null
+  },
+  {
+    "id": "67a37058-ed2b-484b-b540-eef62d85ce25",
+    "titel": "26M116 NIET INGEDIEND Motie Dring het aantal dumpingen terug",
+    "type": "Motie",
+    "partij": null,
+    "fracties": [],
+    "indiener": "Klos, Peter",
+    "medeondertekenaars": [
+      "Keijser, Jaap\nKoca, Yusuf\nHendriks, Nick"
+    ],
+    "datum": "2026-12-17",
+    "agendapunt": "Raadsvergadering 17-12-2026 6.2. Grondstoffenplan 2027-2032",
+    "status": "niet ingediend",
+    "voor_pct": null,
+    "tegen_pct": null,
+    "fracties_voor": null,
+    "fracties_tegen": null
+  },
+  {
+    "id": "38e32761-8c3f-4314-96b7-49cb805629a7",
+    "titel": "26M115 Motie Grondstoffenplan – Hogere beloning recycle-keuze",
+    "type": "Motie",
+    "partij": "ROSA\nSP\nPvdD\nPRO",
+    "fracties": [
+      "ROSA\nSP\nPvdD\nPRO"
+    ],
+    "indiener": "Schuttevaer, Mariska",
+    "medeondertekenaars": [
+      "Groot, Anna de\nPieterson, Marijn\nMarlen, David van"
+    ],
+    "datum": "2026-12-17",
+    "agendapunt": "Raadsvergadering 17-12-2026 6.2. Grondstoffenplan 2027-2032",
+    "status": "",
+    "voor_pct": 26,
+    "tegen_pct": 74,
+    "fracties_voor": "Partij voor de Dieren (1), PRO (6), ROSA (2), SP (1)",
+    "fracties_tegen": "CDA  (1), D66 (2), Democratisch Zaanstad (2), DENK (2), Forum voor Democratie (3), Lokaal Zaans (8), POV (4), PVV (3), VVD (3)"
+  },
+  {
+    "id": "fe7e8615-d4a1-46c3-8436-0fb45d878689",
+    "titel": "26M114 (gewijzigd) Motie Grondstoffenplan – Beloon ook de laagste inkomens",
+    "type": "Motie",
+    "partij": "PvdD\nSP\nROSA\nPRO",
+    "fracties": [
+      "PvdD\nSP\nROSA\nPRO"
+    ],
+    "indiener": "Schuttevaer, Mariska",
+    "medeondertekenaars": [
+      "Groot, Anna de\nPieterson, Marijn\nMarlen, David van"
+    ],
+    "datum": "2026-12-17",
+    "agendapunt": "Raadsvergadering 17-12-2026 6.2. Grondstoffenplan 2027-2032",
+    "status": "",
+    "voor_pct": 61,
+    "tegen_pct": 39,
+    "fracties_voor": "CDA  (1), D66 (2), DENK (2), Lokaal Zaans (8), Partij voor de Dieren (1), PRO (6), ROSA (2), SP (1)",
+    "fracties_tegen": "Democratisch Zaanstad (2), Forum voor Democratie (3), POV (4), PVV (3), VVD (3)"
+  },
+  {
+    "id": "ba5d7e0d-febe-486a-9c42-1df9cfebe2dd",
+    "titel": "26M112 (gewijzigd) Motie Eerst maken, dan pas breken",
+    "type": "Motie",
+    "partij": "PvdD\nSP\nROSA\nPRO",
+    "fracties": [
+      "PvdD\nSP\nROSA\nPRO"
+    ],
+    "indiener": "Pieterson, Marijn",
+    "medeondertekenaars": [
+      "Groot, Anna de\nSchuttevaer, Mariska \nMarlen, David van"
+    ],
+    "datum": "2026-12-17",
+    "agendapunt": "Raadsvergadering 17-12-2026 6.2. Grondstoffenplan 2027-2032",
+    "status": "",
+    "voor_pct": 34,
+    "tegen_pct": 66,
+    "fracties_voor": "CDA  (1), DENK (2), Partij voor de Dieren (1), PRO (6), ROSA (2), SP (1)",
+    "fracties_tegen": "D66 (2), Democratisch Zaanstad (2), Forum voor Democratie (3), Lokaal Zaans (8), POV (4), PVV (3), VVD (3)"
+  },
+  {
+    "id": "af175220-6d99-4d12-8bfc-9b290456a371",
+    "titel": "26M108 Motie Een mobiele milieustraat in Zaanse wijken en dorpen",
+    "type": "Motie",
+    "partij": "CDA\nPvdD",
+    "fracties": [
+      "CDA\nPvdD"
+    ],
+    "indiener": "Hendriks, Nick",
+    "medeondertekenaars": [
+      "Pieterson, Marijn"
+    ],
+    "datum": "2026-12-17",
+    "agendapunt": "Raadsvergadering 17-12-2026 6.2. Grondstoffenplan 2027-2032",
+    "status": "",
+    "voor_pct": 39,
+    "tegen_pct": 61,
+    "fracties_voor": "CDA  (1), Forum voor Democratie (3), Partij voor de Dieren (1), POV (4), PRO (6)",
+    "fracties_tegen": "D66 (2), Democratisch Zaanstad (2), DENK (2), Lokaal Zaans (8), PVV (3), ROSA (2), SP (1), VVD (3)"
+  },
+  {
+    "id": "ad4fc881-c5e3-4094-9130-e45391a65048",
+    "titel": "26M106 Motie Bereid Zaanstad voor op gescheiden inzameling van luiers, menstruatie- en incontinentiemateriaal",
+    "type": "Motie",
+    "partij": "CDA\nD66\nSP",
+    "fracties": [
+      "CDA\nD66\nSP"
+    ],
+    "indiener": "Hendriks, Nick",
+    "medeondertekenaars": [
+      "Vos, Robbert\nGroot, Anna de"
+    ],
+    "datum": "2026-12-17",
+    "agendapunt": "Raadsvergadering 17-12-2026 6.2. Grondstoffenplan 2027-2032",
+    "status": "",
+    "voor_pct": null,
+    "tegen_pct": null,
+    "fracties_voor": null,
+    "fracties_tegen": null
+  },
+  {
+    "id": "8cf79ec4-58e0-4892-b4ea-4138c44d5b1f",
+    "titel": "26M104 Motie Vreemd Onderzoek naar de inzet en financiering van SUS-teams in het Zaanse uitgaansgebied",
+    "type": "Motie",
+    "partij": "PVV",
+    "fracties": [
+      "PVV"
+    ],
+    "indiener": "Cornelisse, Natasja",
+    "medeondertekenaars": [],
+    "datum": "2026-12-17",
+    "agendapunt": "Raadsvergadering 17-12-2026 7.4. 26M104 Motie Vreemd Onderzoek naar de inzet en financiering van SUS-teams in het Zaanse uitgaansgebied",
+    "status": "",
+    "voor_pct": 76,
+    "tegen_pct": 24,
+    "fracties_voor": "CDA  (1), D66 (2), DENK (2), Lokaal Zaans (8), POV (4), PRO (6), PVV (3), VVD (3)",
+    "fracties_tegen": "Democratisch Zaanstad (2), Forum voor Democratie (3), Partij voor de Dieren (1), ROSA (2), SP (1)"
   },
   {
     "id": "1bd5705a-7108-43a4-8b3e-e0ad6a6c8848",

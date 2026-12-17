@@ -4,15 +4,173 @@
     "titel": "RV Najaarsrapportage 2026",
     "datum": "2026-12-17",
     "uitslag": "",
-    "uitslag_tekst": null,
-    "voor_pct": null,
-    "tegen_pct": null,
-    "onthouding_pct": null,
-    "fracties_voor": null,
-    "fracties_tegen": null,
+    "uitslag_tekst": "92% Voor",
+    "voor_pct": 92,
+    "tegen_pct": 8,
+    "onthouding_pct": 0,
+    "fracties_voor": "CDA (1), D66 (2), DENK (2), Forum voor Democratie (3), Lokaal Zaans (8), Partij voor de Dieren (1), POV (4), PRO (6), PVV (3), ROSA (2), VVD (3)",
+    "fracties_tegen": "Democratisch Zaanstad (2), SP (1)",
     "fracties_onthouding": null,
-    "raadsleden_voor": [],
-    "raadsleden_tegen": [],
+    "raadsleden_voor": [
+      {
+        "naam": "Hendriks, Nick",
+        "fractie": "CDA"
+      },
+      {
+        "naam": "Haan, Jochem de",
+        "fractie": "D66"
+      },
+      {
+        "naam": "Vos, Robbert",
+        "fractie": "D66"
+      },
+      {
+        "naam": "Hellings",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Orlando",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Koca, Yusuf",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Doorn, Dick",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Jahn, Ingrid",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Uitert, Elano van",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Amesfoort, Kevin van",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Degenhart, Rens",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Doeves, Fanny",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Ineke, Joey",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Klos, Peter",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Kraakman, Ingrid",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Vissers, Leny",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Zaal, Marijke",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Pieterson, Marijn",
+        "fractie": "Partij voor de Dieren"
+      },
+      {
+        "naam": "Hoffs, Denise",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Keijser, Jaap",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Keijser, Nino",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Velden, Perry van der",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Belkasmi, Abdelhak",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Ejder, Zozan",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Horst, Liv van der",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Lenarduzzi, Romana",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Zeltsburg, Lilit",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Sluis, Jonathan van der",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Barends, Menno",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Boomsma, Boy",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Cornelisse, Natasja",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Kuyper, Hans",
+        "fractie": "ROSA"
+      },
+      {
+        "naam": "Schuttevaer, Mariska",
+        "fractie": "ROSA"
+      },
+      {
+        "naam": "Davelaar, Casper",
+        "fractie": "VVD"
+      },
+      {
+        "naam": "Lopes, Fidel",
+        "fractie": "VVD"
+      },
+      {
+        "naam": "Pollarini, Gianni",
+        "fractie": "VVD"
+      }
+    ],
+    "raadsleden_tegen": [
+      {
+        "naam": "Kerkhoven, Jos",
+        "fractie": "Democratisch Zaanstad"
+      },
+      {
+        "naam": "Rot, Juliette",
+        "fractie": "Democratisch Zaanstad"
+      },
+      {
+        "naam": "Groot, Anna de",
+        "fractie": "SP"
+      }
+    ],
     "raadsleden_onthouding": [],
     "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/0476d0cf-39cc-4697-b86f-7f43242401c1",
     "bijgewerkt": "2026-12-17"
@@ -22,15 +180,173 @@
     "titel": "RV Grondstoffenplan 2027-2032",
     "datum": "2026-12-17",
     "uitslag": "",
-    "uitslag_tekst": null,
-    "voor_pct": null,
-    "tegen_pct": null,
-    "onthouding_pct": null,
-    "fracties_voor": null,
-    "fracties_tegen": null,
+    "uitslag_tekst": "79% Voor",
+    "voor_pct": 79,
+    "tegen_pct": 21,
+    "onthouding_pct": 0,
+    "fracties_voor": "CDA (1), D66 (2), DENK (2), Lokaal Zaans (8), Partij voor de Dieren (1), POV (4), PRO (6), ROSA (2), SP (1), VVD (3)",
+    "fracties_tegen": "Democratisch Zaanstad (2), Forum voor Democratie (3), PVV (3)",
     "fracties_onthouding": null,
-    "raadsleden_voor": [],
-    "raadsleden_tegen": [],
+    "raadsleden_voor": [
+      {
+        "naam": "Hendriks, Nick",
+        "fractie": "CDA"
+      },
+      {
+        "naam": "Haan, Jochem de",
+        "fractie": "D66"
+      },
+      {
+        "naam": "Vos, Robbert",
+        "fractie": "D66"
+      },
+      {
+        "naam": "Hellings",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Orlando",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Koca, Yusuf",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Amesfoort, Kevin van",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Degenhart, Rens",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Doeves, Fanny",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Ineke, Joey",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Klos, Peter",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Kraakman, Ingrid",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Vissers, Leny",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Zaal, Marijke",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Pieterson, Marijn",
+        "fractie": "Partij voor de Dieren"
+      },
+      {
+        "naam": "Hoffs, Denise",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Keijser, Jaap",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Keijser, Nino",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Velden, Perry van der",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Belkasmi, Abdelhak",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Ejder, Zozan",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Horst, Liv van der",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Lenarduzzi, Romana",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Zeltsburg, Lilit",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Sluis, Jonathan van der",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Kuyper, Hans",
+        "fractie": "ROSA"
+      },
+      {
+        "naam": "Schuttevaer, Mariska",
+        "fractie": "ROSA"
+      },
+      {
+        "naam": "Groot, Anna de",
+        "fractie": "SP"
+      },
+      {
+        "naam": "Davelaar, Casper",
+        "fractie": "VVD"
+      },
+      {
+        "naam": "Lopes, Fidel",
+        "fractie": "VVD"
+      },
+      {
+        "naam": "Pollarini, Gianni",
+        "fractie": "VVD"
+      }
+    ],
+    "raadsleden_tegen": [
+      {
+        "naam": "Kerkhoven, Jos",
+        "fractie": "Democratisch Zaanstad"
+      },
+      {
+        "naam": "Rot, Juliette",
+        "fractie": "Democratisch Zaanstad"
+      },
+      {
+        "naam": "Doorn, Dick",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Jahn, Ingrid",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Uitert, Elano van",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Barends, Menno",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Boomsma, Boy",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Cornelisse, Natasja",
+        "fractie": "PVV"
+      }
+    ],
     "raadsleden_onthouding": [],
     "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/0546db23-87c2-45ed-8e04-fb7b46dfe55b",
     "bijgewerkt": "2026-12-17"
@@ -40,14 +356,171 @@
     "titel": "RV Integraal Veiligheidsplan 2027 - 2030",
     "datum": "2026-12-17",
     "uitslag": "",
-    "uitslag_tekst": null,
-    "voor_pct": null,
-    "tegen_pct": null,
-    "onthouding_pct": null,
-    "fracties_voor": null,
+    "uitslag_tekst": "100% Voor",
+    "voor_pct": 100,
+    "tegen_pct": 0,
+    "onthouding_pct": 0,
+    "fracties_voor": "CDA (1), D66 (2), Democratisch Zaanstad (2), DENK (2), Forum voor Democratie (3), Lokaal Zaans (8), Partij voor de Dieren (1), POV (4), PRO (6), PVV (3), ROSA (2), SP (1), VVD (3)",
     "fracties_tegen": null,
     "fracties_onthouding": null,
-    "raadsleden_voor": [],
+    "raadsleden_voor": [
+      {
+        "naam": "Hendriks, Nick",
+        "fractie": "CDA"
+      },
+      {
+        "naam": "Haan, Jochem de",
+        "fractie": "D66"
+      },
+      {
+        "naam": "Vos, Robbert",
+        "fractie": "D66"
+      },
+      {
+        "naam": "Kerkhoven, Jos",
+        "fractie": "Democratisch Zaanstad"
+      },
+      {
+        "naam": "Rot, Juliette",
+        "fractie": "Democratisch Zaanstad"
+      },
+      {
+        "naam": "Hellings",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Orlando",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Koca, Yusuf",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Doorn, Dick",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Jahn, Ingrid",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Uitert, Elano van",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Amesfoort, Kevin van",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Degenhart, Rens",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Doeves, Fanny",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Ineke, Joey",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Klos, Peter",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Kraakman, Ingrid",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Vissers, Leny",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Zaal, Marijke",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Pieterson, Marijn",
+        "fractie": "Partij voor de Dieren"
+      },
+      {
+        "naam": "Hoffs, Denise",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Keijser, Jaap",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Keijser, Nino",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Velden, Perry van der",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Belkasmi, Abdelhak",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Ejder, Zozan",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Horst, Liv van der",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Lenarduzzi, Romana",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Zeltsburg, Lilit",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Sluis, Jonathan van der",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Barends, Menno",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Boomsma, Boy",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Cornelisse, Natasja",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Kuyper, Hans",
+        "fractie": "ROSA"
+      },
+      {
+        "naam": "Schuttevaer, Mariska",
+        "fractie": "ROSA"
+      },
+      {
+        "naam": "Groot, Anna de",
+        "fractie": "SP"
+      },
+      {
+        "naam": "Davelaar, Casper",
+        "fractie": "VVD"
+      },
+      {
+        "naam": "Lopes, Fidel",
+        "fractie": "VVD"
+      },
+      {
+        "naam": "Pollarini, Gianni",
+        "fractie": "VVD"
+      }
+    ],
     "raadsleden_tegen": [],
     "raadsleden_onthouding": [],
     "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/504cbf8b-4875-4b9c-b998-665fb4fd6c28",
@@ -58,14 +531,171 @@
     "titel": "RV Verordening tot wijziging van de Re-integratieverordening Participatiewet Zaanstad 2025",
     "datum": "2026-12-17",
     "uitslag": "",
-    "uitslag_tekst": null,
-    "voor_pct": null,
-    "tegen_pct": null,
-    "onthouding_pct": null,
-    "fracties_voor": null,
+    "uitslag_tekst": "100% Voor",
+    "voor_pct": 100,
+    "tegen_pct": 0,
+    "onthouding_pct": 0,
+    "fracties_voor": "CDA (1), D66 (2), Democratisch Zaanstad (2), DENK (2), Forum voor Democratie (3), Lokaal Zaans (8), Partij voor de Dieren (1), POV (4), PRO (6), PVV (3), ROSA (2), SP (1), VVD (3)",
     "fracties_tegen": null,
     "fracties_onthouding": null,
-    "raadsleden_voor": [],
+    "raadsleden_voor": [
+      {
+        "naam": "Hendriks, Nick",
+        "fractie": "CDA"
+      },
+      {
+        "naam": "Haan, Jochem de",
+        "fractie": "D66"
+      },
+      {
+        "naam": "Vos, Robbert",
+        "fractie": "D66"
+      },
+      {
+        "naam": "Kerkhoven, Jos",
+        "fractie": "Democratisch Zaanstad"
+      },
+      {
+        "naam": "Rot, Juliette",
+        "fractie": "Democratisch Zaanstad"
+      },
+      {
+        "naam": "Hellings",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Orlando",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Koca, Yusuf",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Doorn, Dick",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Jahn, Ingrid",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Uitert, Elano van",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Amesfoort, Kevin van",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Degenhart, Rens",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Doeves, Fanny",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Ineke, Joey",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Klos, Peter",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Kraakman, Ingrid",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Vissers, Leny",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Zaal, Marijke",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Pieterson, Marijn",
+        "fractie": "Partij voor de Dieren"
+      },
+      {
+        "naam": "Hoffs, Denise",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Keijser, Jaap",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Keijser, Nino",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Velden, Perry van der",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Belkasmi, Abdelhak",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Ejder, Zozan",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Horst, Liv van der",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Lenarduzzi, Romana",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Zeltsburg, Lilit",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Sluis, Jonathan van der",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Barends, Menno",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Boomsma, Boy",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Cornelisse, Natasja",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Kuyper, Hans",
+        "fractie": "ROSA"
+      },
+      {
+        "naam": "Schuttevaer, Mariska",
+        "fractie": "ROSA"
+      },
+      {
+        "naam": "Groot, Anna de",
+        "fractie": "SP"
+      },
+      {
+        "naam": "Davelaar, Casper",
+        "fractie": "VVD"
+      },
+      {
+        "naam": "Lopes, Fidel",
+        "fractie": "VVD"
+      },
+      {
+        "naam": "Pollarini, Gianni",
+        "fractie": "VVD"
+      }
+    ],
     "raadsleden_tegen": [],
     "raadsleden_onthouding": [],
     "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/72a0672d-b48a-4417-9e96-50b9b0d98668",
@@ -76,14 +706,171 @@
     "titel": "RV Verordening maatregelen Participatiewet, IOAW en IOAZ",
     "datum": "2026-12-17",
     "uitslag": "",
-    "uitslag_tekst": null,
-    "voor_pct": null,
-    "tegen_pct": null,
-    "onthouding_pct": null,
-    "fracties_voor": null,
+    "uitslag_tekst": "100% Voor",
+    "voor_pct": 100,
+    "tegen_pct": 0,
+    "onthouding_pct": 0,
+    "fracties_voor": "CDA (1), D66 (2), Democratisch Zaanstad (2), DENK (2), Forum voor Democratie (3), Lokaal Zaans (8), Partij voor de Dieren (1), POV (4), PRO (6), PVV (3), ROSA (2), SP (1), VVD (3)",
     "fracties_tegen": null,
     "fracties_onthouding": null,
-    "raadsleden_voor": [],
+    "raadsleden_voor": [
+      {
+        "naam": "Hendriks, Nick",
+        "fractie": "CDA"
+      },
+      {
+        "naam": "Haan, Jochem de",
+        "fractie": "D66"
+      },
+      {
+        "naam": "Vos, Robbert",
+        "fractie": "D66"
+      },
+      {
+        "naam": "Kerkhoven, Jos",
+        "fractie": "Democratisch Zaanstad"
+      },
+      {
+        "naam": "Rot, Juliette",
+        "fractie": "Democratisch Zaanstad"
+      },
+      {
+        "naam": "Hellings",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Orlando",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Koca, Yusuf",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Doorn, Dick",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Jahn, Ingrid",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Uitert, Elano van",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Amesfoort, Kevin van",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Degenhart, Rens",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Doeves, Fanny",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Ineke, Joey",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Klos, Peter",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Kraakman, Ingrid",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Vissers, Leny",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Zaal, Marijke",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Pieterson, Marijn",
+        "fractie": "Partij voor de Dieren"
+      },
+      {
+        "naam": "Hoffs, Denise",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Keijser, Jaap",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Keijser, Nino",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Velden, Perry van der",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Belkasmi, Abdelhak",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Ejder, Zozan",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Horst, Liv van der",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Lenarduzzi, Romana",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Zeltsburg, Lilit",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Sluis, Jonathan van der",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Barends, Menno",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Boomsma, Boy",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Cornelisse, Natasja",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Kuyper, Hans",
+        "fractie": "ROSA"
+      },
+      {
+        "naam": "Schuttevaer, Mariska",
+        "fractie": "ROSA"
+      },
+      {
+        "naam": "Groot, Anna de",
+        "fractie": "SP"
+      },
+      {
+        "naam": "Davelaar, Casper",
+        "fractie": "VVD"
+      },
+      {
+        "naam": "Lopes, Fidel",
+        "fractie": "VVD"
+      },
+      {
+        "naam": "Pollarini, Gianni",
+        "fractie": "VVD"
+      }
+    ],
     "raadsleden_tegen": [],
     "raadsleden_onthouding": [],
     "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/fd53489c-206e-40b1-b107-f92b1c268b12",
@@ -94,14 +881,171 @@
     "titel": "RV Re-integratieverordening Participatiewet Zaanstad 2027",
     "datum": "2026-12-17",
     "uitslag": "",
-    "uitslag_tekst": null,
-    "voor_pct": null,
-    "tegen_pct": null,
-    "onthouding_pct": null,
-    "fracties_voor": null,
+    "uitslag_tekst": "100% Voor",
+    "voor_pct": 100,
+    "tegen_pct": 0,
+    "onthouding_pct": 0,
+    "fracties_voor": "CDA (1), D66 (2), Democratisch Zaanstad (2), DENK (2), Forum voor Democratie (3), Lokaal Zaans (8), Partij voor de Dieren (1), POV (4), PRO (6), PVV (3), ROSA (2), SP (1), VVD (3)",
     "fracties_tegen": null,
     "fracties_onthouding": null,
-    "raadsleden_voor": [],
+    "raadsleden_voor": [
+      {
+        "naam": "Hendriks, Nick",
+        "fractie": "CDA"
+      },
+      {
+        "naam": "Haan, Jochem de",
+        "fractie": "D66"
+      },
+      {
+        "naam": "Vos, Robbert",
+        "fractie": "D66"
+      },
+      {
+        "naam": "Kerkhoven, Jos",
+        "fractie": "Democratisch Zaanstad"
+      },
+      {
+        "naam": "Rot, Juliette",
+        "fractie": "Democratisch Zaanstad"
+      },
+      {
+        "naam": "Hellings",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Orlando",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Koca, Yusuf",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Doorn, Dick",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Jahn, Ingrid",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Uitert, Elano van",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Amesfoort, Kevin van",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Degenhart, Rens",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Doeves, Fanny",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Ineke, Joey",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Klos, Peter",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Kraakman, Ingrid",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Vissers, Leny",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Zaal, Marijke",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Pieterson, Marijn",
+        "fractie": "Partij voor de Dieren"
+      },
+      {
+        "naam": "Hoffs, Denise",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Keijser, Jaap",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Keijser, Nino",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Velden, Perry van der",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Belkasmi, Abdelhak",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Ejder, Zozan",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Horst, Liv van der",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Lenarduzzi, Romana",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Zeltsburg, Lilit",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Sluis, Jonathan van der",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Barends, Menno",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Boomsma, Boy",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Cornelisse, Natasja",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Kuyper, Hans",
+        "fractie": "ROSA"
+      },
+      {
+        "naam": "Schuttevaer, Mariska",
+        "fractie": "ROSA"
+      },
+      {
+        "naam": "Groot, Anna de",
+        "fractie": "SP"
+      },
+      {
+        "naam": "Davelaar, Casper",
+        "fractie": "VVD"
+      },
+      {
+        "naam": "Lopes, Fidel",
+        "fractie": "VVD"
+      },
+      {
+        "naam": "Pollarini, Gianni",
+        "fractie": "VVD"
+      }
+    ],
     "raadsleden_tegen": [],
     "raadsleden_onthouding": [],
     "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/8b1edf5f-b11a-4cbf-991b-a135539764b0",
@@ -112,17 +1056,347 @@
     "titel": "RV Algemeen Delegatiebesluit Zaanstad 2026",
     "datum": "2026-12-17",
     "uitslag": "",
-    "uitslag_tekst": null,
-    "voor_pct": null,
-    "tegen_pct": null,
-    "onthouding_pct": null,
-    "fracties_voor": null,
-    "fracties_tegen": null,
+    "uitslag_tekst": "95% Voor",
+    "voor_pct": 95,
+    "tegen_pct": 5,
+    "onthouding_pct": 0,
+    "fracties_voor": "CDA (1), D66 (2), DENK (2), Forum voor Democratie (3), Lokaal Zaans (7), Partij voor de Dieren (1), POV (4), PRO (6), PVV (3), ROSA (2), SP (1), VVD (3)",
+    "fracties_tegen": "Democratisch Zaanstad (2)",
     "fracties_onthouding": null,
-    "raadsleden_voor": [],
-    "raadsleden_tegen": [],
+    "raadsleden_voor": [
+      {
+        "naam": "Hendriks, Nick",
+        "fractie": "CDA"
+      },
+      {
+        "naam": "Haan, Jochem de",
+        "fractie": "D66"
+      },
+      {
+        "naam": "Vos, Robbert",
+        "fractie": "D66"
+      },
+      {
+        "naam": "Hellings",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Orlando",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Koca, Yusuf",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Doorn, Dick",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Jahn, Ingrid",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Uitert, Elano van",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Amesfoort, Kevin van",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Doeves, Fanny",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Ineke, Joey",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Klos, Peter",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Kraakman, Ingrid",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Vissers, Leny",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Zaal, Marijke",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Pieterson, Marijn",
+        "fractie": "Partij voor de Dieren"
+      },
+      {
+        "naam": "Hoffs, Denise",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Keijser, Jaap",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Keijser, Nino",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Velden, Perry van der",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Belkasmi, Abdelhak",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Ejder, Zozan",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Horst, Liv van der",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Lenarduzzi, Romana",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Zeltsburg, Lilit",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Sluis, Jonathan van der",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Barends, Menno",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Boomsma, Boy",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Cornelisse, Natasja",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Kuyper, Hans",
+        "fractie": "ROSA"
+      },
+      {
+        "naam": "Schuttevaer, Mariska",
+        "fractie": "ROSA"
+      },
+      {
+        "naam": "Groot, Anna de",
+        "fractie": "SP"
+      },
+      {
+        "naam": "Davelaar, Casper",
+        "fractie": "VVD"
+      },
+      {
+        "naam": "Lopes, Fidel",
+        "fractie": "VVD"
+      },
+      {
+        "naam": "Pollarini, Gianni",
+        "fractie": "VVD"
+      }
+    ],
+    "raadsleden_tegen": [
+      {
+        "naam": "Kerkhoven, Jos",
+        "fractie": "Democratisch Zaanstad"
+      },
+      {
+        "naam": "Rot, Juliette",
+        "fractie": "Democratisch Zaanstad"
+      }
+    ],
     "raadsleden_onthouding": [],
     "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/dad6d1bd-fc49-4e84-87af-893f70f52e8a",
+    "bijgewerkt": "2026-12-17"
+  },
+  {
+    "id": "6e6b3fcc-c57f-41b3-9cf1-ae50bad05a7c",
+    "titel": "OV1: Motie 26M111 van de agenda halen",
+    "datum": "2026-12-17",
+    "uitslag": "",
+    "uitslag_tekst": "37% Voor",
+    "voor_pct": 37,
+    "tegen_pct": 63,
+    "onthouding_pct": 0,
+    "fracties_voor": "D66 (2), DENK (2), Partij voor de Dieren (1), PRO (6), ROSA (2), SP (1)",
+    "fracties_tegen": "CDA (1), Democratisch Zaanstad (2), Forum voor Democratie (3), Lokaal Zaans (8), POV (4), PVV (3), VVD (3)",
+    "fracties_onthouding": null,
+    "raadsleden_voor": [
+      {
+        "naam": "Haan, Jochem de",
+        "fractie": "D66"
+      },
+      {
+        "naam": "Vos, Robbert",
+        "fractie": "D66"
+      },
+      {
+        "naam": "Hellings",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Orlando",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Koca, Yusuf",
+        "fractie": "DENK"
+      },
+      {
+        "naam": "Pieterson, Marijn",
+        "fractie": "Partij voor de Dieren"
+      },
+      {
+        "naam": "Belkasmi, Abdelhak",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Ejder, Zozan",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Horst, Liv van der",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Lenarduzzi, Romana",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Zeltsburg, Lilit",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Sluis, Jonathan van der",
+        "fractie": "PRO"
+      },
+      {
+        "naam": "Kuyper, Hans",
+        "fractie": "ROSA"
+      },
+      {
+        "naam": "Schuttevaer, Mariska",
+        "fractie": "ROSA"
+      },
+      {
+        "naam": "Groot, Anna de",
+        "fractie": "SP"
+      }
+    ],
+    "raadsleden_tegen": [
+      {
+        "naam": "Hendriks, Nick",
+        "fractie": "CDA"
+      },
+      {
+        "naam": "Kerkhoven, Jos",
+        "fractie": "Democratisch Zaanstad"
+      },
+      {
+        "naam": "Rot, Juliette",
+        "fractie": "Democratisch Zaanstad"
+      },
+      {
+        "naam": "Doorn, Dick",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Jahn, Ingrid",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Uitert, Elano van",
+        "fractie": "Forum voor Democratie"
+      },
+      {
+        "naam": "Amesfoort, Kevin van",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Degenhart, Rens",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Doeves, Fanny",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Ineke, Joey",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Klos, Peter",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Kraakman, Ingrid",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Vissers, Leny",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Zaal, Marijke",
+        "fractie": "Lokaal Zaans"
+      },
+      {
+        "naam": "Hoffs, Denise",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Keijser, Jaap",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Keijser, Nino",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Velden, Perry van der",
+        "fractie": "POV"
+      },
+      {
+        "naam": "Barends, Menno",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Boomsma, Boy",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Cornelisse, Natasja",
+        "fractie": "PVV"
+      },
+      {
+        "naam": "Davelaar, Casper",
+        "fractie": "VVD"
+      },
+      {
+        "naam": "Lopes, Fidel",
+        "fractie": "VVD"
+      },
+      {
+        "naam": "Pollarini, Gianni",
+        "fractie": "VVD"
+      }
+    ],
+    "raadsleden_onthouding": [],
+    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/6e6b3fcc-c57f-41b3-9cf1-ae50bad05a7c",
     "bijgewerkt": "2026-12-17"
   },
   {
