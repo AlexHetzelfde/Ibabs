@@ -579,11 +579,11 @@
     ],
     "datum": "2026-12-17",
     "agendapunt": "Raadsvergadering 17-12-2026 6.2. Grondstoffenplan 2027-2032",
-    "status": null,
-    "voor_pct": null,
-    "tegen_pct": null,
-    "fracties_voor": null,
-    "fracties_tegen": null
+    "status": "verworpen",
+    "voor_pct": 32,
+    "tegen_pct": 68,
+    "fracties_voor": "Democratisch Zaanstad (2), Forum voor Democratie (3), POV (4), PVV (3)",
+    "fracties_tegen": "CDA  (1), D66 (2), DENK (2), Lokaal Zaans (8), Partij voor de Dieren (1), PRO (6), ROSA (2), SP (1), VVD (3)"
   },
   {
     "id": "af45094e-fe65-4b9a-a0a4-25391b1f0c6a",
