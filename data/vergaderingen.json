@@ -1,5 +1,20 @@
 [
   {
+    "id": "7256f079-8ba2-4854-87e8-6f71f4d76426",
+    "titel": "Raadsvergadering",
+    "type": "Raadsvergadering",
+    "datum": "2027-01-28",
+    "start": "2027-01-28T19:00:00",
+    "eind": "2027-01-28T23:00:00",
+    "locatie": "Raadzaal",
+    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Agenda/Index/7256f079-8ba2-4854-87e8-6f71f4d76426",
+    "video_id": null,
+    "video_link": null,
+    "heeft_video": true,
+    "agendapunten": [],
+    "bijgewerkt": "31-12-2026"
+  },
+  {
     "id": "00b47192-c923-41a5-9d23-82b5e62be223",
     "titel": "Raadsvergadering",
     "type": "Raadsvergadering",
